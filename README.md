@@ -14,6 +14,6 @@
 <br><br>
 
 <a href="https://github.com/nojohan/osint-casefiles"><img src="https://img.shields.io/badge/CASE_FILES-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="mailto:nojohan@proton.me"><img src="https://img.shields.io/badge/CONTACT-000000?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+<a href="mailto:nojohann@proton.me"><img src="https://img.shields.io/badge/CONTACT-000000?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
 
 </div>
