@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NoJohan/NoJohan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+███╗   ██╗ ██████╗      ██╗ ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗
+████╗  ██║██╔═══██╗     ██║██╔═══██╗██║  ██║██╔══██╗████╗  ██║
+██╔██╗ ██║██║   ██║     ██║██║   ██║███████║███████║██╔██╗ ██║
+██║╚██╗██║██║   ██║██   ██║██║   ██║██╔══██║██╔══██║██║╚██╗██║
+██║ ╚████║╚██████╔╝╚█████╔╝╚██████╔╝██║  ██║██║  ██║██║ ╚████║
+╚═╝  ╚═══╝ ╚═════╝  ╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
+```
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1500&color=8B949E&center=true&vCenter=true&width=500&lines=OSINT+%2F+BLUE+TEAM" alt="OSINT / BLUE TEAM" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+
+<a href="https://github.com/nojohan/osint-casefiles"><img src="https://img.shields.io/badge/CASE_FILES-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:nojohan@proton.me"><img src="https://img.shields.io/badge/CONTACT-000000?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+
+</div>
